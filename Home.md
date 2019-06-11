@@ -36,6 +36,7 @@
 * "nmap -O --osscan-guess" #agressive os scan
 * "-v" #increases verbosity level
 * "-vv" #most verbosity
+* "-p-" #ports 1-65535
 * _Scan Concealing Techniques_
 * "--data-length (bytes)" #add additional data to packet size to avoid firewall length detection
 * "--randomize-hosts" #scan hosts in random order #default is sequential 
