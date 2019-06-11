@@ -49,3 +49,4 @@
 * Basic options still require little user input
 * Can customize file name or scan type if users so choose
 * Accept user input to create a cronjob to run script at certain times #user would need to set up default network and make sure output files unique 
+* Menus: "Choose Network and Commence Scan", "Schedule Scan", "Customize Scan" 
