@@ -7,7 +7,15 @@
 * arp -a to send discovered ip addresses to the targets.txt file
 * remove duplicates 
 * count devices found 
- 
+> broadcastip="$(ip addr | grep global | cut -d ' ' -f 8)" #broadcast address discovery
+> ping -b -c 10 -i 20 $broadcastip #broadcast ping
+> arp-scan --interface=$interface --localnet > arpscan.txt
+> cat arpscan.txt | grep -F '.' | grep -v -F '(' | cut -f 1 > arpscan_ips.txt
+> nmap -n -sn 192.0.2.0/24 -oG - | awk '/Up$/{print $2}' > nmapscan_ips.txt
+> arpdata="arp -a | cut -d ' ' -f 1,2,4 | sed 's/[()]//g'"  #get hostname + ip + MAC through ARP -f 1,2,4
+> eval $arpdata > arpdata.txt # (Hostname | IP | MAC)
+
+
 **2.** **vulnerability discovery options that are more accurate than searchsploit and look for CVEs**
 
 **3.** **nmap scripting engine**
