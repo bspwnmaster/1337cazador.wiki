@@ -36,4 +36,6 @@
 * "--data-length <bytes>" #add additional data to packet size to avoid firewall length detection
 * "--randomize-hosts" #scan hosts in random order #default is sequential 
 
-
+**5.** **generation of unique files based on date**
+* "-oX 'results-%m-%d-%H'" #using strftime nmap syntax 
+* Or use Date command to create file as a variable
