@@ -27,7 +27,7 @@
 
 ### **4.** **giving user options for nmap scan type**
 * _Spoofing (MAC, IP address)_
-* "-D [decoy1,decoy2,ME,RND]" #RND:<number> random decoys #should be an online ip address #hosts also scanning network
+* "-D [decoy1,decoy2,ME,RND]" #RND:(number) random decoys #should be an online ip address #hosts also scanning network
 * "-S (sourceip)" #spoof source address #usually won't receive reply packets #makes network thinks someone else is scanning them
 * "--spoof-mac 0" #randomly spoof source mac address
 * "--spoof-mac (mac address, prefix, or vendor name)" #vendor information located in nmap-mac-prefixes file #ex: Dell, Apple, Cisco, Hewlett Packard
