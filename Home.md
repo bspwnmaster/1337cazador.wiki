@@ -17,7 +17,7 @@
 
 
 ### **2.** **vulnerability discovery options that are more accurate than searchsploit and look for CVEs**
-* Solution has yet to be found
+* Best solution has yet to be found
 * Possibly "vulscan" nmap script. Just would have to deal with keeping local csv file updated.
 
 ### **3.** **nmap scripting engine**
