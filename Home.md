@@ -44,3 +44,8 @@
 * "-oX 'results-%m-%d-%H'" #using strftime nmap syntax 
 * Or use Date command to create file as a variable
 * Possibly ask user input for what the file name should be called
+
+### **6.** **creation of command line menu**
+* Basic options still require little user input
+* Can customize file name or scan type if users so choose
+* Accept user input to create a cronjob to run script at certain times #user would need to set up default network and make sure output files unique 
